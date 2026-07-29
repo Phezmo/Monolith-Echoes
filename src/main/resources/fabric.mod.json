@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "monolithechoes",
+  "version": "${version}",
+  "name": "MonolithEchoes",
+  "description": "This is my first Minecraft mod. Nothing crazy just vibe coding a bit.",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/monolithechoes/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "me.phezmo.monolithechoes.client.MonolithechoesDataGenerator"
+    ],
+    "client": [
+      "me.phezmo.monolithechoes.client.MonolithechoesClient"
+    ],
+    "main": [
+      "me.phezmo.monolithechoes.Monolithechoes"
+    ]
+  },
+  "mixins": [
+    "monolithechoes.mixins.json",
+    {
+      "config": "monolithechoes.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
