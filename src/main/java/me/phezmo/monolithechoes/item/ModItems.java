@@ -15,14 +15,15 @@ import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ToolMaterial;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import java.util.function.Function;
 
 public class ModItems {
 
-  public static final TagKey<Block> INCORRECT_FOR_TEST = TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath("monolithechoes", "incorrect_for_test"));
+  private static final TagKey<Block> INCORRECT_FOR_TEST = TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath("monolithechoes", "incorrect_for_test"));
 
-  public static final Item TEST_ITEM = register("test", Item::new, new Item.Properties().
+  private static final Item TEST_ITEM = register("test", Item::new, new Item.Properties().
           stacksTo(1).
           sword(
             new ToolMaterial(

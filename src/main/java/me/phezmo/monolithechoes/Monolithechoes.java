@@ -1,5 +1,6 @@
 package me.phezmo.monolithechoes;
 
+import me.phezmo.monolithechoes.block.ModBlocks;
 import me.phezmo.monolithechoes.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 import org.slf4j.Logger;
@@ -16,6 +17,7 @@ public class Monolithechoes implements ModInitializer {
     LOGGER.info("monolithechoes has started up.");
 
     ModItems.initialize();
+    ModBlocks.initialize();
 
   }
 }
